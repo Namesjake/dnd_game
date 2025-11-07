@@ -1,0 +1,16 @@
+{
+    "name": "Jake",
+    "level": 1,
+    "exp": 50,
+    "hp": 12,
+    "max_hp": 30,
+    "gold": 0,
+    "inventory": [],
+    "equipped_weapon": null,
+    "equipped_armor": null,
+    "slayer_task": {
+        "monster_type": "Zombie",
+        "amount": 3,
+        "kills_done": 0
+    }
+}
